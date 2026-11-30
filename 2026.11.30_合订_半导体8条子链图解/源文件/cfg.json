@@ -1,0 +1,18 @@
+{
+  "out": "E:/Writing/wx-mp/2026.11.30_合订_半导体8条子链图解/源文件/封面.html",
+  "title_main": "一张图看懂：",
+  "title_hl": "8条子链",
+  "sub": "半导体业务链条入门 · 谁供货 / 谁加工 / 谁买单",
+  "date": "2026.11.30",
+  "flash": "001",
+  "kicker": "CHAIN MAP / 入门",
+  "desk": "BEGINNER DESK",
+  "foot_sig": "GPU BRIEF · FACTS ≠ CLAIMS",
+  "kw1": "上游供货", "kw2": "中游加工", "kw3": "下游买单",
+  "m1_label": "chains", "m1_value": "08",
+  "m2_label": "layers", "m2_value": "03",
+  "m3_label": "companies", "m3_value": "32+",
+  "p_event": "上游造工具与耗材，中游把图纸变芯片",
+  "p_conflict": "下游把芯片装进机器，变成收入",
+  "p_view": "8条子链：硅片/PCB/设备/材料/封测/算力/EDA/功率"
+}

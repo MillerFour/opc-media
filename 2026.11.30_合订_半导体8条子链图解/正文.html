@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一张图看懂半导体：8条子链入门</title>
+<style>
+  body { background: #e8ece1; margin: 0; padding: 24px 0; }
+</style>
+</head>
+<body>
+<!-- Nvidia 绿黑风格 · 合并图解版 · 正文内嵌视觉，无外部图片依赖 -->
+<section style="text-align:left;max-width:677px;margin:0 auto;background:#f7f9f3;padding:22px 18px 32px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;border:1px solid #dfe8d2;">
+
+  <!-- ===== 头部 ===== -->
+  <section style="text-align:left;background:#0d1509;border-radius:10px;padding:26px 22px 20px;margin-bottom:18px;">
+    <section style="text-align:left;display:flex;justify-content:space-between;align-items:center;">
+      <span style="display:inline-block;background:#76b900;color:#0d1509;font-size:11.5px;font-weight:800;letter-spacing:3px;padding:4px 11px;">CHAIN MAP · 入门</span>
+      <span style="font-size:11px;color:#8fa37a;letter-spacing:1.5px;font-family:Consolas,monospace;">2026.11.30 GMT+8</span>
+    </section>
+    <section style="text-align:left;margin:16px 0 0;font-size:24px;font-weight:800;color:#f0f6e6;line-height:1.4;letter-spacing:-0.4px;">一张图看懂半导体：8 条子链入门</section>
+    <section style="text-align:left;margin:9px 0 0;font-size:13px;color:#9fb08a;line-height:1.8;">不堆术语。每条链只讲三件事：谁供货、谁加工、谁买单。</section>
+    <section style="text-align:left;margin:16px 0 0;border-top:1px solid #2c3a1c;padding-top:10px;font-size:11.5px;color:#76b900;letter-spacing:1.5px;font-family:Consolas,monospace;">▦ NVIDIA BRIEF // 8 CHAINS // FACTS ≠ CLAIMS</section>
+  </section>
+
+  <!-- ===== 入门第一层：一句话总览 ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-radius:8px;padding:16px 16px 14px;margin-bottom:16px;">
+    <p style="text-align:left;margin:0 0 10px;font-size:12px;font-weight:800;color:#4c7a00;letter-spacing:2px;font-family:Consolas,monospace;">// 00 先看懂这件事</p>
+    <p style="text-align:left;margin:0;font-size:15px;color:#35402b;line-height:1.85;">芯片不是一家公司造出来的。它是一条流水线：<strong>先有人做工具和材料</strong>，<strong>再有人把图纸变成芯片</strong>，<strong>最后有人把芯片装进机器</strong>。下面 8 条子链，都是这条流水线的某个侧面。</p>
+  </section>
+
+  <!-- ===== 主图：三段总览 ===== -->
+  <section style="text-align:left;background:#0d1509;border-radius:8px;padding:16px 14px;margin-bottom:16px;">
+    <p style="text-align:left;margin:0 0 12px;font-size:11.5px;font-weight:800;color:#76b900;letter-spacing:2px;font-family:Consolas,monospace;">// MASTER FLOW · 全链三段</p>
+    <section style="text-align:left;display:flex;align-items:stretch;">
+      <section style="text-align:left;flex:1;background:#1a2a10;border:1px solid #2c3a1c;border-radius:6px;padding:10px 8px;">
+        <p style="text-align:left;margin:0;font-size:12px;font-weight:800;color:#76b900;">① 上游</p>
+        <p style="text-align:left;margin:5px 0 0;font-size:11.5px;color:#d6e4c4;line-height:1.6;">造工具<br>做耗材</p>
+      </section>
+      <p style="text-align:center;margin:0 4px;font-size:18px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#1a2a10;border:1px solid #2c3a1c;border-radius:6px;padding:10px 8px;">
+        <p style="text-align:left;margin:0;font-size:12px;font-weight:800;color:#76b900;">② 中游</p>
+        <p style="text-align:left;margin:5px 0 0;font-size:11.5px;color:#d6e4c4;line-height:1.6;">图纸<br>变芯片</p>
+      </section>
+      <p style="text-align:center;margin:0 4px;font-size:18px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#1a2a10;border:1px solid #2c3a1c;border-radius:6px;padding:10px 8px;">
+        <p style="text-align:left;margin:0;font-size:12px;font-weight:800;color:#76b900;">③ 下游</p>
+        <p style="text-align:left;margin:5px 0 0;font-size:11.5px;color:#d6e4c4;line-height:1.6;">芯片<br>变机器</p>
+      </section>
+    </section>
+    <p style="text-align:left;margin:10px 0 0;font-size:11px;color:#8fa37a;line-height:1.6;">▲ 一句话记法：上游卖铲子，中游做芯片，下游用芯片。</p>
+  </section>
+
+  <!-- ===== 卡片通用样式说明写在注释里 ===== -->
+  <!-- 每张子链卡：编号 + 名称 + 卡点 + 三格流程条 + 公司标签 -->
+
+  <!-- ===== 01 硅片 ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-left:4px solid #76b900;border-radius:0 8px 8px 0;padding:14px 14px 12px;margin-bottom:10px;">
+    <p style="text-align:left;margin:0 0 4px;font-size:14px;font-weight:800;color:#1c2614;">01 硅片 <span style="font-size:11px;font-weight:600;color:#4c7a00;">卡的不是硅料，是 12 英寸验证</span></p>
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;color:#5a6650;">芯片的「地基」，越纯越大越难做。</p>
+    <section style="text-align:left;display:flex;gap:4px;">
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">上游 硅料</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">多晶硅<br>石英坩埚<br>长晶炉</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">中游 拉棒抛光</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">切片 研磨<br>抛光 外延<br>12 英寸主战场</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">下游 晶圆厂</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">代工<br>存储原厂<br>面板厂</p></section>
+    </section>
+    <p style="text-align:left;margin:8px 0 0;font-size:11px;color:#5a6650;line-height:1.6;">合盛硅业 603260.SH · 晶盛机电 300316.SZ · 沪硅产业 688126.SH · 中芯国际 688981.SH</p>
+  </section>
+
+  <!-- ===== 02 PCB ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-left:4px solid #76b900;border-radius:0 8px 8px 0;padding:14px 14px 12px;margin-bottom:10px;">
+    <p style="text-align:left;margin:0 0 4px;font-size:14px;font-weight:800;color:#1c2614;">02 PCB <span style="font-size:11px;font-weight:600;color:#4c7a00;">卡在上游基材，不在板厂</span></p>
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;color:#5a6650;">所有电子零件的「连接板」。</p>
+    <section style="text-align:left;display:flex;gap:4px;">
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">上游 基材</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">铜箔 玻纤布<br>电子纱 树脂<br>HVLP 铜箔</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">中游 压板做板</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">覆铜板 CCL<br>多层板 HDI<br>封装基板</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">下游 装机</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">AI 服务器<br>交换机 光模块<br>汽车电子</p></section>
+    </section>
+    <p style="text-align:left;margin:8px 0 0;font-size:11px;color:#5a6650;line-height:1.6;">中国巨石 600176.SH · 生益科技 600183.SH · 沪电股份 002463.SZ · 工业富联 601138.SH</p>
+  </section>
+
+  <!-- ===== 03 设备 ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-left:4px solid #76b900;border-radius:0 8px 8px 0;padding:14px 14px 12px;margin-bottom:10px;">
+    <p style="text-align:left;margin:0 0 4px;font-size:14px;font-weight:800;color:#1c2614;">03 设备 <span style="font-size:11px;font-weight:600;color:#4c7a00;">整机 29%，零部件只有 7.1%</span></p>
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;color:#5a6650;">造芯片的机器，本身就是一条链。</p>
+    <section style="text-align:left;display:flex;gap:4px;">
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">上游 零部件</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">光学件 射频电源<br>真空泵 MFC<br>静电卡盘</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">中游 整机</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">光刻 刻蚀<br>薄膜 清洗<br>CMP 量检测</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">下游 扩产</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">晶圆代工<br>存储原厂<br>封测厂</p></section>
+    </section>
+    <p style="text-align:left;margin:8px 0 0;font-size:11px;color:#5a6650;line-height:1.6;">富创精密 688409.SH · 北方华创 002371.SZ · 中微公司 688012.SH · 拓荆科技 688072.SH</p>
+  </section>
+
+  <!-- ===== 04 材料 ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-left:4px solid #76b900;border-radius:0 8px 8px 0;padding:14px 14px 12px;margin-bottom:10px;">
+    <p style="text-align:left;margin:0 0 4px;font-size:14px;font-weight:800;color:#1c2614;">04 材料 <span style="font-size:11px;font-weight:600;color:#4c7a00;">ArF 光刻胶不足 1%</span></p>
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;color:#5a6650;">耗材，随晶圆厂开工量一起消耗。</p>
+    <section style="text-align:left;display:flex;gap:4px;">
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">上游 原料</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">高纯石英砂<br>氟化工原料<br>光刻胶树脂</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">中游 耗材</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">光刻胶 特气<br>靶材 抛光液<br>掩膜版</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">下游 制造</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">晶圆制造<br>封测<br>稼动率决定用量</p></section>
+    </section>
+    <p style="text-align:left;margin:8px 0 0;font-size:11px;color:#5a6650;line-height:1.6;">南大光电 300346.SZ · 华特气体 688268.SH · 安集科技 688019.SH · 江丰电子 300666.SZ</p>
+  </section>
+
+  <!-- ===== 05 封测 ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-left:4px solid #76b900;border-radius:0 8px 8px 0;padding:14px 14px 12px;margin-bottom:10px;">
+    <p style="text-align:left;margin:0 0 4px;font-size:14px;font-weight:800;color:#1c2614;">05 封测 <span style="font-size:11px;font-weight:600;color:#4c7a00;">先进封装已过半，卡在 CoWoS</span></p>
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;color:#5a6650;">给芯片穿上外壳、接上引脚、测一遍。</p>
+    <section style="text-align:left;display:flex;gap:4px;">
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">上游 基板设备</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">封装基板<br>键合丝 塑封料<br>测试机 探针台</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">中游 封装测试</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">传统 → 晶圆级<br>→ SiP / Chiplet<br>→ CoWoS 后段</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">下游 用芯片</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">AI 芯片 HBM<br>汽车电子<br>消费电子</p></section>
+    </section>
+    <p style="text-align:left;margin:8px 0 0;font-size:11px;color:#5a6650;line-height:1.6;">深南电路 002916.SZ · 长电科技 600584.SH · 通富微电 002156.SZ · 华天科技 002185.SZ</p>
+  </section>
+
+  <!-- ===== 06 算力芯片 ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-left:4px solid #76b900;border-radius:0 8px 8px 0;padding:14px 14px 12px;margin-bottom:10px;">
+    <p style="text-align:left;margin:0 0 4px;font-size:14px;font-weight:800;color:#1c2614;">06 算力芯片 <span style="font-size:11px;font-weight:600;color:#4c7a00;">双卡点：CoWoS 产能 + HBM 供给</span></p>
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;color:#5a6650;">AI 服务器里最贵的那部分。</p>
+    <section style="text-align:left;display:flex;gap:4px;">
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">上游 产能</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">EDA / IP<br>晶圆代工<br>先进封装</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">中游 芯片</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">GPU / ASIC<br>HBM 存储<br>互连 光模块</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">下游 算力</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">AI 服务器<br>智算中心<br>云厂商</p></section>
+    </section>
+    <p style="text-align:left;margin:8px 0 0;font-size:11px;color:#5a6650;line-height:1.6;">海光信息 688041.SH · 寒武纪 688256.SH · 澜起科技 688008.SH · 浪潮信息 000977.SZ</p>
+  </section>
+
+  <!-- ===== 07 EDA/IP ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-left:4px solid #76b900;border-radius:0 8px 8px 0;padding:14px 14px 12px;margin-bottom:10px;">
+    <p style="text-align:left;margin:0 0 4px;font-size:14px;font-weight:800;color:#1c2614;">07 EDA · IP <span style="font-size:11px;font-weight:600;color:#4c7a00;">数字后端国产化约 8%</span></p>
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;color:#5a6650;">设计芯片用的软件和现成电路模块。</p>
+    <section style="text-align:left;display:flex;gap:4px;">
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">上游 人才/IP 核</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">算法人才<br>处理器核<br>接口 / 物理 IP</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">中游 工具</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">综合 布局布线<br>物理验证 签核<br>制造 / 封测类</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">下游 设计公司</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">Fabless<br>流片 → 晶圆厂<br>→ 封测厂</p></section>
+    </section>
+    <p style="text-align:left;margin:8px 0 0;font-size:11px;color:#5a6650;line-height:1.6;">华大九天 301269.SZ · 概伦电子 688206.SH · 广立微 301095.SZ · 芯原股份 688521.SH</p>
+  </section>
+
+  <!-- ===== 08 功率半导体 ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-left:4px solid #76b900;border-radius:0 8px 8px 0;padding:14px 14px 12px;margin-bottom:16px;">
+    <p style="text-align:left;margin:0 0 4px;font-size:14px;font-weight:800;color:#1c2614;">08 功率半导体 <span style="font-size:11px;font-weight:600;color:#4c7a00;">SiC 衬底占成本 47%</span></p>
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;color:#5a6650;">管电流开关的芯片，电车和光伏都要用。</p>
+    <section style="text-align:left;display:flex;gap:4px;">
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">上游 衬底</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">硅片<br>SiC 粉料衬底<br>外延片</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">中游 器件</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">MOSFET IGBT<br>SiC / GaN<br>功率模块</p></section>
+      <p style="text-align:center;margin:0;font-size:14px;color:#76b900;align-self:center;">→</p>
+      <section style="text-align:left;flex:1;background:#f1f6e9;border-radius:5px;padding:8px 7px;"><p style="margin:0;font-size:11px;font-weight:800;color:#4c7a00;">下游 装机</p><p style="margin:4px 0 0;font-size:11px;color:#35402b;line-height:1.55;">新能源车主驱<br>光伏储能<br>工控 / 电源</p></section>
+    </section>
+    <p style="text-align:left;margin:8px 0 0;font-size:11px;color:#5a6650;line-height:1.6;">天岳先进 688234.SH · 士兰微 600460.SH · 斯达半导 603290.SH · 比亚迪 002594.SZ</p>
+  </section>
+
+  <!-- ===== 8 条卡点总表 ===== -->
+  <section style="text-align:left;background:#0d1509;border-radius:8px;padding:16px 16px 14px;margin-bottom:16px;">
+    <p style="text-align:left;margin:0 0 10px;font-size:11.5px;font-weight:800;color:#76b900;letter-spacing:2px;font-family:Consolas,monospace;">// WHERE THE BOTTLENECK IS · 8 条链的卡点</p>
+    <p style="text-align:left;margin:0 0 5px;font-size:12px;color:#d6e4c4;line-height:1.7;">01 硅片 ▸ 12 英寸验证与良率　02 PCB ▸ 上游电子布 / HVLP 铜箔</p>
+    <p style="text-align:left;margin:0 0 5px;font-size:12px;color:#d6e4c4;line-height:1.7;">03 设备 ▸ 零部件 7.1%　04 材料 ▸ ArF 光刻胶 &lt;1%</p>
+    <p style="text-align:left;margin:0 0 5px;font-size:12px;color:#d6e4c4;line-height:1.7;">05 封测 ▸ CoWoS 后段　06 算力 ▸ CoWoS 产能 + HBM</p>
+    <p style="text-align:left;margin:0;font-size:12px;color:#d6e4c4;line-height:1.7;">07 EDA ▸ 数字后端约 8%　08 功率 ▸ SiC 衬底 + 车规认证</p>
+  </section>
+
+  <!-- ===== 小白词典 ===== -->
+  <section style="text-align:left;background:#ffffff;border:1px solid #dfe8d2;border-radius:8px;padding:14px 16px;margin-bottom:16px;">
+    <p style="text-align:left;margin:0 0 8px;font-size:12px;font-weight:800;color:#4c7a00;letter-spacing:2px;font-family:Consolas,monospace;">// 术语速记</p>
+    <p style="text-align:left;margin:0 0 5px;font-size:12.5px;color:#35402b;line-height:1.7;"><b style="color:#4c7a00;">Fabless</b>　只设计、不建厂　　<b style="color:#4c7a00;">Foundry</b>　只代工、不做设计</p>
+    <p style="text-align:left;margin:0 0 5px;font-size:12.5px;color:#35402b;line-height:1.7;"><b style="color:#4c7a00;">OSAT</b>　专做封装测试　　<b style="color:#4c7a00;">CCL</b>　覆铜板，PCB 的原料</p>
+    <p style="text-align:left;margin:0;font-size:12.5px;color:#35402b;line-height:1.7;"><b style="color:#4c7a00;">CoWoS</b>　先进封装　　<b style="color:#4c7a00;">HBM</b>　AI 芯片配套的高速内存</p>
+  </section>
+
+  <!-- ===== 数据来源 ===== -->
+  <section style="text-align:left;border-top:1px solid #dfe8d2;padding-top:12px;margin-bottom:12px;">
+    <p style="text-align:left;margin:0 0 5px;font-size:11.5px;font-weight:700;color:#666;">资料来源与时点</p>
+    <p style="text-align:left;margin:0;font-size:11px;color:#8b9780;line-height:1.8;">SEMI、Prismark、Yole、集微咨询、野村证券转引，公司三季报与公告，申万行业成分估值（2026-09～11-30）。机构预测与转引数据非一手来源，需核实原文。国产化率存在多口径差异，图中取其一。</p>
+  </section>
+
+  <!-- ===== 口径说明 ===== -->
+  <section style="text-align:left;background:#f1f6e9;border-radius:8px;padding:13px 15px;margin-bottom:14px;">
+    <p style="text-align:left;margin:0 0 6px;font-size:12.5px;font-weight:700;color:#35402b;">口径说明</p>
+    <p style="text-align:left;margin:0;font-size:11.5px;color:#5a6650;line-height:1.8;">本文是业务链条入门图解，只讲「谁供货、谁加工、谁买单」，不做景气判断，不构成投资建议，不推荐任何标的。公司仅为环节示例，非完整名单。</p>
+  </section>
+
+  <section style="text-align:center;border-top:1px solid #dfe8d2;padding:12px 0 0;">
+    <span style="font-size:11.5px;color:#8b9780;letter-spacing:3px;font-family:Consolas,monospace;">— 快讯完 · FLASH —</span>
+  </section>
+
+</section>
+</body>
+</html>
