@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}body{background:#e8ece1}
+#fig{width:1200px;height:560px;overflow:hidden;position:relative;background:#0d1509;
+ background-image:linear-gradient(rgba(118,185,0,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(118,185,0,.07) 1px,transparent 1px);
+ background-size:44px 44px;padding:34px 50px 26px;color:#d6e4c4;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif}
+.m{font-family:Consolas,monospace}.tag{display:inline-block;background:#76b900;color:#0d1509;font-size:12px;font-weight:800;letter-spacing:3px;padding:5px 13px}
+h1{font-size:33px;color:#f0f6e6;margin:13px 0 5px}.sub{font-size:14px;color:#9fb08a;margin-bottom:20px}
+.flow{display:flex;gap:10px;align-items:stretch}
+.card{flex:1;border-radius:10px;padding:15px 18px;min-height:174px}
+.l{background:#f7f9f3;border:1px solid #dfe8d2;border-left:4px solid #76b900}
+.d{background:#0d1509;border:1px solid #2c3a1c;border-left:4px solid #76b900}
+.ct{font-size:12px;font-weight:800;letter-spacing:2px;color:#4c7a00}.d .ct{color:#76b900}
+.tt{font-size:17px;font-weight:800;color:#1c2614;margin:5px 0 8px}.d .tt{color:#f0f6e6}
+.big{font-size:36px;font-weight:800;color:#1c2614;line-height:1.1}.d .big{color:#a6e22e}
+.li{font-size:13.5px;line-height:1.85;margin-top:6px}.l .li{color:#35402b}.d .li{color:#d6e4c4}
+.arrow{font-size:24px;color:#76b900;align-self:center}
+.bar{margin-top:18px;background:#4c7a00;border-radius:8px;padding:12px 18px;display:flex;align-items:center;justify-content:space-between}
+.bar .a{font-size:16px;font-weight:800;color:#f0f6e6}.bar .b{font-size:12px;color:#d6e4c4}
+.foot{margin-top:13px;font-size:11.5px;color:#8fa37a;line-height:1.7}
+</style></head><body><div id="fig">
+<span class="tag m">TIME FLASH · 为什么时间会变</span>
+<h1>两只效应一起拉，钟每天净快 38 微秒</h1>
+<div class="sub m">// 狭义相对论慢 7 μs　＋　广义相对论快 45 μs　＝　净快 38 μs / 天</div>
+<div class="flow">
+ <div class="card l"><div class="ct m">// 01 SPECIAL</div><div class="tt">狭义 · 跑得快</div>
+   <div class="big m">−7 μs</div>
+   <div class="li">GPS 卫星时速约 1.4 万千米<br>速度越高，星载钟走得越慢</div></div>
+ <div class="arrow">＋</div>
+ <div class="card l"><div class="ct m">// 02 GENERAL</div><div class="tt">广义 · 站得高</div>
+   <div class="big m">+45 μs</div>
+   <div class="li">轨道高约 2 万千米，引力位更高<br>引力越弱，星载钟走得越快</div></div>
+ <div class="arrow">→</div>
+ <div class="card d"><div class="ct m">// 03 NET</div><div class="tt">相抵之后 · 净快</div>
+   <div class="big m">+38 μs</div>
+   <div class="li">约 38000 纳秒 / 天<br>发射前把钟频率调慢约百亿分之 4.5</div></div>
+</div>
+<div class="bar"><span class="a">不修会怎样：每天累积约 10 公里定位误差</span><span class="b m">另有 38.7 / 39 微秒、近 12 公里口径，属取整与轨道口径差异</span></div>
+<div class="foot m">$ source: 北斗卫星导航系统官网《为什么要用相对论为 GPS 导航提供修正》2017-10-11 · 调慢频率据台大 CASE（转引，需核实原文）· 编辑部绘制</div>
+</div></body></html>
