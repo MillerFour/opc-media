@@ -1,0 +1,168 @@
+{
+ "title": "一张图看懂半导体：8 条子链入门",
+ "abstract": "不堆术语。8 条子链各讲三件事：谁供货、谁加工、谁买单，附卡点总表与术语速记。",
+ "cover_img": "https://yanxuvip.cn/static/cover/20261201/c46815277b21.jpg",
+ "blocks": [
+  {
+   "type": "lead",
+   "content": "芯片不是一家公司造出来的。它是一条流水线：先有人做工具和材料，再有人把图纸变成芯片，最后有人把芯片装进机器。下面 8 条子链，都是这条流水线的某个侧面。"
+  },
+  {
+   "type": "paragraph",
+   "content": "一句话记法：上游卖铲子，中游做芯片，下游用芯片。"
+  },
+  {
+   "type": "image",
+   "data": {
+    "url": "mcp/20261201/6b926ebdc3f6.jpg",
+    "alt": "8 条子链卡点总表",
+    "caption": "8 条子链的业务链条与卡点 · 编辑部绘制"
+   }
+  },
+  {
+   "type": "heading",
+   "content": "8 条子链，逐条看"
+  },
+  {
+   "type": "heading",
+   "content": "01 硅片　卡的不是硅料，是 12 英寸验证"
+  },
+  {
+   "type": "paragraph",
+   "content": "上游 硅料：多晶硅、石英坩埚、长晶炉 → 中游 拉棒抛光：切片、研磨、抛光、外延，12 英寸主战场 → 下游 晶圆厂：代工、存储原厂、面板厂"
+  },
+  {
+   "type": "paragraph",
+   "content": "环节示例：合盛硅业 603260.SH · 晶盛机电 300316.SZ · 沪硅产业 688126.SH · 中芯国际 688981.SH"
+  },
+  {
+   "type": "heading",
+   "content": "02 PCB　卡在上游基材，不在板厂"
+  },
+  {
+   "type": "paragraph",
+   "content": "上游 基材：铜箔、电子玻纤布、特种树脂 → 中游 压板做板：覆铜板 CCL、多层板、HDI、封装基板 → 下游 装机：AI 服务器、交换机、光模块、汽车电子"
+  },
+  {
+   "type": "paragraph",
+   "content": "环节示例：中国巨石 600176.SH · 生益科技 600183.SH · 沪电股份 002463.SZ · 工业富联 601138.SH"
+  },
+  {
+   "type": "heading",
+   "content": "03 设备　整机 29%，零部件只有 7.1%"
+  },
+  {
+   "type": "paragraph",
+   "content": "上游 零部件：光学件、射频电源、真空泵、静电卡盘 → 中游 整机：光刻、刻蚀、薄膜、清洗、CMP、量检测 → 下游 扩产：晶圆代工、存储原厂、封测厂"
+  },
+  {
+   "type": "paragraph",
+   "content": "环节示例：富创精密 688409.SH · 北方华创 002371.SZ · 中微公司 688012.SH · 拓荆科技 688072.SH"
+  },
+  {
+   "type": "heading",
+   "content": "04 材料　ArF 光刻胶不足 1%"
+  },
+  {
+   "type": "paragraph",
+   "content": "上游 原料：高纯石英砂、氟化工、光刻胶树脂 → 中游 耗材：光刻胶、特气、靶材、抛光液、掩膜版 → 下游 制造封测：稼动率决定用量"
+  },
+  {
+   "type": "paragraph",
+   "content": "环节示例：南大光电 300346.SZ · 华特气体 688268.SH · 安集科技 688019.SH · 江丰电子 300666.SZ"
+  },
+  {
+   "type": "heading",
+   "content": "05 封测　先进封装已过半，卡在 CoWoS"
+  },
+  {
+   "type": "paragraph",
+   "content": "上游 基板设备：封装基板、键合丝、塑封料、测试机 → 中游 封装测试：传统 → 晶圆级 → SiP / Chiplet → CoWoS 后段 → 下游 用芯片：AI 芯片、HBM、汽车电子"
+  },
+  {
+   "type": "paragraph",
+   "content": "环节示例：深南电路 002916.SZ · 长电科技 600584.SH · 通富微电 002156.SZ · 华天科技 002185.SZ"
+  },
+  {
+   "type": "heading",
+   "content": "06 算力芯片　双卡点：CoWoS 产能 + HBM 供给"
+  },
+  {
+   "type": "paragraph",
+   "content": "上游 产能：EDA / IP、晶圆代工、先进封装 → 中游 芯片：GPU / ASIC、HBM、互连、光模块 → 下游 算力：AI 服务器、智算中心、云厂商"
+  },
+  {
+   "type": "paragraph",
+   "content": "环节示例：海光信息 688041.SH · 寒武纪 688256.SH · 澜起科技 688008.SH · 浪潮信息 000977.SZ"
+  },
+  {
+   "type": "heading",
+   "content": "07 EDA · IP　数字后端国产化约 8%"
+  },
+  {
+   "type": "paragraph",
+   "content": "上游 人才与 IP 核：处理器核、接口与物理 IP → 中游 工具：综合、布局布线、物理验证、签核 → 下游 设计公司：Fabless 流片"
+  },
+  {
+   "type": "paragraph",
+   "content": "环节示例：华大九天 301269.SZ · 概伦电子 688206.SH · 广立微 301095.SZ · 芯原股份 688521.SH"
+  },
+  {
+   "type": "heading",
+   "content": "08 功率半导体　SiC 衬底占成本 47%"
+  },
+  {
+   "type": "paragraph",
+   "content": "上游 衬底：硅片、SiC 衬底、外延片 → 中游 器件：MOSFET、IGBT、SiC / GaN、功率模块 → 下游 装机：新能源车主驱、光伏储能、工控"
+  },
+  {
+   "type": "paragraph",
+   "content": "环节示例：天岳先进 688234.SH · 士兰微 600460.SH · 斯达半导 603290.SH · 比亚迪 002594.SZ"
+  },
+  {
+   "type": "heading",
+   "content": "卡点总表"
+  },
+  {
+   "type": "list",
+   "data": {
+    "style": "unordered",
+    "items": [
+     "01 硅片 ▸ 12 英寸验证与良率　02 PCB ▸ 上游电子布 / HVLP 铜箔",
+     "03 设备 ▸ 零部件 7.1%　04 材料 ▸ ArF 光刻胶不足 1%",
+     "05 封测 ▸ CoWoS 后段　06 算力 ▸ CoWoS 产能 + HBM",
+     "07 EDA ▸ 数字后端约 8%　08 功率 ▸ SiC 衬底 + 车规认证"
+    ]
+   }
+  },
+  {
+   "type": "heading",
+   "content": "术语速记"
+  },
+  {
+   "type": "list",
+   "data": {
+    "style": "unordered",
+    "items": [
+     "Fabless　只设计、不建厂　　Foundry　只代工、不做设计",
+     "OSAT　专做封装测试　　CCL　覆铜板，PCB 的原料",
+     "CoWoS　先进封装　　HBM　AI 芯片配套的高速内存"
+    ]
+   }
+  },
+  {
+   "type": "quote",
+   "content": "资料来源：SEMI、Prismark、Yole、集微咨询、野村证券转引，公司三季报与公告，申万行业成分估值（2026-09～11-30）。机构预测与转引数据非一手来源，需核实原文。国产化率存在多口径差异，文中取其一。"
+  },
+  {
+   "type": "paragraph",
+   "content": "口径说明：本文是业务链条入门图解，只讲「谁供货、谁加工、谁买单」，不做景气判断，不构成投资建议，不推荐任何标的。公司仅为环节示例，非完整名单。"
+  },
+  {
+   "type": "end",
+   "data": {
+    "text": "END"
+   }
+  }
+ ]
+}

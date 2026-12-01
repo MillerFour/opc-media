@@ -1,0 +1,23 @@
+{
+  "out": "E:/Writing/wx-mp/2026.12.01_卫星授时校准入门/源文件/封面.html",
+  "title_main": "两万公里的钟：",
+  "title_hl": "每天快38微秒",
+  "sub": "卫星为什么会走快 · 有几种钟 · 授时系统怎么把时间递到你手里",
+  "date": "2026.12.01",
+  "flash": "001",
+  "kicker": "TIME FLASH / 入门",
+  "desk": "TIME DESK",
+  "foot_sig": "FACTS ≠ CLAIMS · 口径已标注",
+  "kw1": "相对论",
+  "kw2": "原子钟",
+  "kw3": "三段链路",
+  "m1_label": "slow",
+  "m1_value": "-7μs",
+  "m2_label": "fast",
+  "m2_value": "+45μs",
+  "m3_label": "net",
+  "m3_value": "+38μs",
+  "p_event": "狭义慢7微秒 · 广义快45微秒",
+  "p_conflict": "不修正：每天累积约10公里定位误差",
+  "p_view": "地面守时 → 空间播发 → 用户解算"
+}

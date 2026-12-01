@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}body{background:#e8ece1}
+#fig{width:1200px;height:900px;background:#0d1509;padding:46px 52px;font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;color:#d6e4c4}
+.m{font-family:Consolas,monospace}.top{font-size:13px;font-weight:800;color:#76b900;letter-spacing:2px}
+h1{font-size:34px;color:#f0f6e6;margin:14px 0 8px}.sub{font-size:15px;color:#9fb08a;margin-bottom:26px}
+.row{display:flex;border-top:1px solid #2c3a1c;padding:13px 0;align-items:center}
+.num{width:52px;font-size:20px;font-weight:800;color:#a6e22e}.name{width:190px;font-size:19px;font-weight:800;color:#f0f6e6}
+.chain{flex:1;font-size:14px;color:#9fb08a}.key{width:340px;font-size:15px;color:#76b900;font-weight:700}
+.foot{margin-top:24px;font-size:12px;color:#8fa37a;line-height:1.8}
+</style></head><body><div id="fig">
+<div class="top m">// BOTTLENECK MAP · 8 CHAINS</div>
+<h1>8 条子链，卡点在哪</h1>
+<div class="sub">上游卖铲子 → 中游做芯片 → 下游用芯片。真正在卡脖子的，只有一段。</div>
+<div class="row"><span class="num m">01</span><span class="name">硅片</span><span class="chain">硅料 → 拉棒抛光 → 晶圆厂</span><span class="key">12 英寸验证与良率</span></div>
+<div class="row"><span class="num m">02</span><span class="name">PCB</span><span class="chain">电子布 → 覆铜板 → AI 服务器</span><span class="key">上游基材 HVLP 铜箔</span></div>
+<div class="row"><span class="num m">03</span><span class="name">设备</span><span class="chain">零部件 → 整机 → 晶圆厂</span><span class="key">零部件国产化 7.1%</span></div>
+<div class="row"><span class="num m">04</span><span class="name">材料</span><span class="chain">树脂 → 光刻胶 → 制造封测</span><span class="key">ArF 胶不足 1%</span></div>
+<div class="row"><span class="num m">05</span><span class="name">封测</span><span class="chain">基板 → OSAT → 算力汽车</span><span class="key">CoWoS 后段外溢</span></div>
+<div class="row"><span class="num m">06</span><span class="name">算力芯片</span><span class="chain">EDA 代工 → GPU → 服务器</span><span class="key">CoWoS 产能 + HBM</span></div>
+<div class="row"><span class="num m">07</span><span class="name">EDA · IP</span><span class="chain">IP 核 → EDA → 芯片设计</span><span class="key">数字后端约 8%</span></div>
+<div class="row"><span class="num m">08</span><span class="name">功率半导体</span><span class="chain">SiC 衬底 → 器件 → 主驱光储</span><span class="key">SiC 衬底 + 车规认证</span></div>
+<div class="foot m">$ source: SEMI / Prismark / Yole / 集微咨询 / 野村转引 · 2026-09~11 · 机构口径需核实原文 · 编辑部绘制</div>
+</div></body></html>
