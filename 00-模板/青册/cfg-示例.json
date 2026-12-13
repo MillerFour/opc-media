@@ -1,0 +1,23 @@
+{
+  "out": "封面.html",
+  "title_main": "文档标题：",
+  "title_hl": "可核查的判断",
+  "sub": "一句话说清覆盖范围与边界，工程师口吻。",
+  "date": "2026.12.13",
+  "flash": "001",
+  "kicker": "MANUAL / 对接指南",
+  "desk": "文档名称",
+  "foot_sig": "FACTS ≠ CLAIMS",
+  "kw1": "契约",
+  "kw2": "流程",
+  "kw3": "自检",
+  "m1_label": "step",
+  "m1_value": "04",
+  "m2_label": "state",
+  "m2_value": "2xx",
+  "m3_label": "limit",
+  "m3_value": "100",
+  "p_event": "先看边界，再动手接入",
+  "p_conflict": "状态只认终态，不认受理回执",
+  "p_view": "结论落到字段、路径与数值"
+}

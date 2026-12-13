@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>青册 · 插图模板基线</title>
+<style>
+  /* 本地预览用；截图时只截 #fig */
+  body { background:#dedad2; margin:0; padding:24px; display:flex; justify-content:center; }
+</style>
+</head>
+<body>
+
+<!-- 主容器：截图 id="fig"，1200×780 -->
+<div id="fig" style="width:1200px;height:640px;box-sizing:border-box;background:#F6F4F0;color:#1B1A18;
+     font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;padding:42px 52px;position:relative;overflow:hidden;">
+
+  <!-- 顶栏 -->
+  <div style="display:flex;align-items:center;gap:11px;padding-bottom:16px;border-bottom:2px solid #33574B;">
+    <span style="width:8px;height:8px;border-radius:50%;background:#33574B;display:inline-block;"></span>
+    <span style="font-size:15px;font-weight:600;">文档名称写在这里</span>
+    <span style="font-size:12px;color:#7C766B;padding-left:12px;border-left:1px solid #E4DFD6;">机制示意图</span>
+    <span style="margin-left:auto;font-family:Consolas,monospace;font-size:11px;color:#33574B;background:#EAF1ED;border:1px solid #D9E6DF;border-radius:999px;padding:3px 10px;">FIG. 001</span>
+  </div>
+
+  <!-- 标题区 -->
+  <p style="margin:28px 0 6px;font-family:Consolas,monospace;font-size:11px;letter-spacing:2.6px;color:#33574B;">// MECHANISM MAP</p>
+  <p style="margin:0 0 8px;font-size:32px;font-weight:600;letter-spacing:-0.5px;">插图标题：一句可核查的判断</p>
+  <p style="margin:0 0 24px;font-size:14px;color:#7C766B;">副题一句话说清这张图展示的是哪个环节、哪条链路。</p>
+
+  <!-- 四步流程卡 -->
+  <div style="display:flex;gap:12px;">
+
+    <div style="flex:1;background:#FFFFFF;border:1px solid #E4DFD6;border-radius:12px;padding:18px 16px;">
+      <p style="margin:0 0 10px;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.4px;color:#33574B;background:#EAF1ED;display:inline-block;padding:3px 7px;border-radius:4px;">01 · INPUT</p>
+      <p style="margin:0 0 8px;font-size:16px;font-weight:600;">第一步</p>
+      <p style="margin:0;font-size:13px;color:#7C766B;line-height:1.75;">一句话说清输入是什么、从哪来、有什么前置。</p>
+      <p style="margin:12px 0 0;font-family:Consolas,monospace;font-size:11px;color:#9C6320;">必填 · 有校验</p>
+    </div>
+
+    <div style="flex:1;background:#FFFFFF;border:1px solid #E4DFD6;border-radius:12px;padding:18px 16px;">
+      <p style="margin:0 0 10px;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.4px;color:#33574B;background:#EAF1ED;display:inline-block;padding:3px 7px;border-radius:4px;">02 · PROCESS</p>
+      <p style="margin:0 0 8px;font-size:16px;font-weight:600;">第二步</p>
+      <p style="margin:0;font-size:13px;color:#7C766B;line-height:1.75;">一句话说清系统做了什么，写清字段或规则。</p>
+      <p style="margin:12px 0 0;font-family:Consolas,monospace;font-size:11px;color:#2E5471;">进行中 · 可轮询</p>
+    </div>
+
+    <div style="flex:1;background:#FFFFFF;border:1px solid #E4DFD6;border-radius:12px;padding:18px 16px;">
+      <p style="margin:0 0 10px;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.4px;color:#33574B;background:#EAF1ED;display:inline-block;padding:3px 7px;border-radius:4px;">03 · RESULT</p>
+      <p style="margin:0 0 8px;font-size:16px;font-weight:600;">第三步</p>
+      <p style="margin:0;font-size:13px;color:#7C766B;line-height:1.75;">一句话说清结果怎么判定，只认终态。</p>
+      <p style="margin:12px 0 0;font-family:Consolas,monospace;font-size:11px;color:#33574B;">成功 · 有回执</p>
+    </div>
+
+    <div style="flex:1;background:#FFFFFF;border:1px solid #E4DFD6;border-radius:12px;padding:18px 16px;">
+      <p style="margin:0 0 10px;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.4px;color:#9A3C32;background:#FBEBE8;display:inline-block;padding:3px 7px;border-radius:4px;">04 · FAIL</p>
+      <p style="margin:0 0 8px;font-size:16px;font-weight:600;">失败分支</p>
+      <p style="margin:0;font-size:13px;color:#7C766B;line-height:1.75;">一句话说清什么情况重试、什么情况停手。</p>
+      <p style="margin:12px 0 0;font-family:Consolas,monospace;font-size:11px;color:#9A3C32;">失败 · 需人工</p>
+    </div>
+  </div>
+
+  <!-- 数据三格 -->
+  <div style="display:flex;background:#FFFFFF;border:1px solid #E4DFD6;border-radius:12px;margin-top:22px;padding:20px 0;">
+    <div style="flex:1;border-right:1px solid #EFEBE4;padding:0 26px;">
+      <p style="margin:0;font-family:Consolas,monospace;font-size:27px;font-weight:600;color:#33574B;">00</p>
+      <p style="margin:4px 0 0;font-size:12px;color:#7C766B;">指标一 · 写清口径</p>
+    </div>
+    <div style="flex:1;border-right:1px solid #EFEBE4;padding:0 26px;">
+      <p style="margin:0;font-family:Consolas,monospace;font-size:27px;font-weight:600;color:#33574B;">0</p>
+      <p style="margin:4px 0 0;font-size:12px;color:#7C766B;">指标二 · 写清来源</p>
+    </div>
+    <div style="flex:1;padding:0 26px;">
+      <p style="margin:0;font-family:Consolas,monospace;font-size:27px;font-weight:600;color:#33574B;">0</p>
+      <p style="margin:4px 0 0;font-size:12px;color:#7C766B;">指标三 · 写清时点</p>
+    </div>
+  </div>
+
+  <!-- 底部提示条 -->
+  <div style="border-left:2px solid #9C6320;background:#FBF1E1;padding:12px 18px;border-radius:0 8px 8px 0;margin-top:20px;">
+    <p style="margin:0;font-size:13px;color:#3D3A35;line-height:1.7;"><span style="font-family:Consolas,monospace;font-size:10.5px;color:#9C6320;letter-spacing:1.2px;">NOTE · </span>这里放一条最容易踩的坑，一句话讲完。</p>
+  </div>
+
+  <p style="position:absolute;left:52px;bottom:18px;margin:0;font-family:Consolas,monospace;font-size:11px;color:#A29B8E;">$ source: 据公开资料整理 · 口径与出处见正文 · 编辑部绘制</p>
+  <p style="position:absolute;right:52px;bottom:18px;margin:0;font-family:Consolas,monospace;font-size:11px;color:#A29B8E;">MANUAL · FIG. 001</p>
+
+</div>
+</body>
+</html>

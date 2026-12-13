@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青册风格 · 正文模板基线（技术文档 / 接口手册）</title>
+<style>
+  /* 此样式块仅供本地预览，粘贴到公众号编辑器时会被丢弃 */
+  body { background: #e6e2db; margin: 0; padding: 24px 0; }
+</style>
+</head>
+<body>
+<!-- ============================================================
+     风格 G · 青册（MANUAL）—— 技术文档 / 接口对接指南专用
+     识别特征：米纸 #F6F4F0 + 松绿 #33574B + 等宽标签 + 深灰代码块
+     七个专属组件：静态顶栏 / eyebrow / 三栏卡 / 接口卡 / 状态芯片 / 流程步骤 / 提示块
+     排版：短段 + 组件化，读者要照着做；与档案（长段论述）相反
+     与锌白（黑白清单）、Nvidia（绿黑快讯）区分：本风格是「可长期查阅的手册」
+     ============================================================ -->
+<!-- 外层容器：复制时从这一行下方开始全选 -->
+<section style="text-align:left;max-width:677px;margin:0 auto;background:#F6F4F0;padding:0 24px 30px;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;color:#1B1A18;font-size:15px;line-height:1.78;">
+
+  <!-- ===== 顶栏：静态细线，不用 JS 进度条 ===== -->
+  <section style="text-align:left;border-bottom:1px solid #E4DFD6;padding:16px 0 12px;">
+    <section style="text-align:left;display:flex;align-items:center;gap:10px;">
+      <span style="width:7px;height:7px;border-radius:50%;background:#33574B;display:inline-block;flex:none;"></span>
+      <span style="font-size:13px;font-weight:600;color:#1B1A18;">文档名称写在这里</span>
+      <span style="font-size:11px;color:#7C766B;padding-left:10px;border-left:1px solid #E4DFD6;">接口实现文档</span>
+      <span style="margin-left:auto;font-family:Consolas,monospace;font-size:10.5px;color:#33574B;border:1px solid #D9E6DF;background:#EAF1ED;border-radius:999px;padding:2px 9px;white-space:nowrap;">v1.0</span>
+    </section>
+    <section style="text-align:left;height:2px;background:#33574B;margin-top:12px;"></section>
+  </section>
+
+  <!-- ===== Hero：等宽眉标 + 大标题 + lede + 标签行 ===== -->
+  <section style="text-align:left;padding:30px 0 8px;">
+    <p style="text-align:left;margin:0 0 14px;font-family:Consolas,monospace;font-size:10.5px;letter-spacing:2.4px;color:#33574B;text-transform:uppercase;">MANUAL / 文档编号 00</p>
+    <p style="text-align:left;margin:0 0 14px;font-size:27px;line-height:1.35;font-weight:600;color:#1B1A18;letter-spacing:-0.4px;">标题写在这里：一个可核查的判断</p>
+    <p style="text-align:left;margin:0 0 16px;font-size:14.5px;color:#3D3A35;line-height:1.85;">导语两到三句：说清这份文档覆盖什么、不覆盖什么。工程师口吻，先给边界，再给结论。</p>
+    <p style="text-align:left;margin:0;">
+      <span style="display:inline-block;font-family:Consolas,monospace;font-size:10.5px;padding:3px 9px;border:1px solid #E4DFD6;border-radius:5px;background:#FFFFFF;color:#7C766B;margin:0 6px 6px 0;">SCOPE</span>
+      <span style="display:inline-block;font-family:Consolas,monospace;font-size:10.5px;padding:3px 9px;border:1px solid #E4DFD6;border-radius:5px;background:#FFFFFF;color:#7C766B;margin:0 6px 6px 0;">2026-12</span>
+      <span style="display:inline-block;font-family:Consolas,monospace;font-size:10.5px;padding:3px 9px;border:1px solid #E4DFD6;border-radius:5px;background:#FFFFFF;color:#7C766B;margin:0 6px 6px 0;">READY</span>
+    </p>
+  </section>
+
+  <!-- ===== 章节 00：编号 + 标题 + 细底线 ===== -->
+  <section style="text-align:left;margin-top:38px;">
+    <section style="text-align:left;display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid #E4DFD6;margin-bottom:18px;">
+      <span style="font-family:Consolas,monospace;font-size:11px;letter-spacing:1.2px;color:#33574B;flex:none;">00</span>
+      <span style="font-size:20px;font-weight:600;color:#1B1A18;">概览与边界</span>
+    </section>
+
+    <p style="text-align:left;margin:0 0 14px;font-size:14px;color:#3D3A35;line-height:1.85;">正文段落短、信息密度高。一段只讲一件事：先说结论，再给字段、路径或数值。不要用大段铺垫。</p>
+
+    <!-- 三栏卡片 -->
+    <section style="text-align:left;display:flex;gap:10px;margin:18px 0 22px;">
+      <section style="text-align:left;flex:1;border:1px solid #E4DFD6;background:#FFFFFF;border-radius:12px;padding:14px 13px;">
+        <p style="text-align:left;margin:0 0 8px;font-family:Consolas,monospace;font-size:9.5px;letter-spacing:1px;color:#33574B;background:#EAF1ED;display:inline-block;padding:2px 6px;border-radius:4px;">COMMON</p>
+        <p style="text-align:left;margin:0 0 5px;font-size:13px;font-weight:600;color:#1B1A18;">公共组件</p>
+        <p style="text-align:left;margin:0;font-size:12px;color:#7C766B;line-height:1.7;">统一错误体、分页元数据与公共请求头，被其他模块引用。</p>
+      </section>
+      <section style="text-align:left;flex:1;border:1px solid #E4DFD6;background:#FFFFFF;border-radius:12px;padding:14px 13px;">
+        <p style="text-align:left;margin:0 0 8px;font-family:Consolas,monospace;font-size:9.5px;letter-spacing:1px;color:#9C6320;background:#FBF1E1;display:inline-block;padding:2px 6px;border-radius:4px;">WRITE</p>
+        <p style="text-align:left;margin:0 0 5px;font-size:13px;font-weight:600;color:#1B1A18;">写入端</p>
+        <p style="text-align:left;margin:0;font-size:12px;color:#7C766B;line-height:1.7;">真正改变状态的那一步，写在单独一节，不混进读接口。</p>
+      </section>
+      <section style="text-align:left;flex:1;border:1px solid #E4DFD6;background:#FFFFFF;border-radius:12px;padding:14px 13px;">
+        <p style="text-align:left;margin:0 0 8px;font-family:Consolas,monospace;font-size:9.5px;letter-spacing:1px;color:#2E5471;background:#E9EFF5;display:inline-block;padding:2px 6px;border-radius:4px;">READ</p>
+        <p style="text-align:left;margin:0 0 5px;font-size:13px;font-weight:600;color:#1B1A18;">读取端</p>
+        <p style="text-align:left;margin:0;font-size:12px;color:#7C766B;line-height:1.7;">轮询与对账用的查询接口，说明刷新节奏与终态判定。</p>
+      </section>
+    </section>
+
+    <!-- 提示块 warn -->
+    <section style="text-align:left;border-left:2px solid #9C6320;background:#FBF1E1;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0 20px;">
+      <span style="display:block;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.2px;color:#9C6320;margin-bottom:5px;text-transform:uppercase;">两条铁律</span>
+      <p style="text-align:left;margin:0 0 7px;font-size:13px;color:#3D3A35;line-height:1.75;"><strong style="font-weight:600;color:#1B1A18;">1. 202 不等于成功。</strong>受理只代表任务开启，结论必须看终态。</p>
+      <p style="text-align:left;margin:0;font-size:13px;color:#3D3A35;line-height:1.75;"><strong style="font-weight:600;color:#1B1A18;">2. 一条不合规，整批不成立。</strong>不存在部分成功，不要用逐条思维看批量结果。</p>
+    </section>
+  </section>
+
+  <!-- ===== 章节 01：接口卡 + 流程 + 清单 ===== -->
+  <section style="text-align:left;margin-top:38px;">
+    <section style="text-align:left;display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid #E4DFD6;margin-bottom:18px;">
+      <span style="font-family:Consolas,monospace;font-size:11px;letter-spacing:1.2px;color:#33574B;flex:none;">01</span>
+      <span style="font-size:20px;font-weight:600;color:#1B1A18;">快速接入</span>
+    </section>
+
+    <p style="text-align:left;margin:0 0 14px;font-size:14px;color:#3D3A35;line-height:1.85;">小标题用 15px 常规字重，靠留白分层，不靠加粗堆积。</p>
+
+    <!-- 接口卡 -->
+    <section style="text-align:left;border:1px solid #E4DFD6;background:#FFFFFF;border-radius:12px;overflow:hidden;margin:16px 0 20px;">
+      <section style="text-align:left;display:flex;align-items:center;gap:10px;padding:11px 14px;border-bottom:1px solid #EFEBE4;flex-wrap:wrap;">
+        <span style="font-family:Consolas,monospace;font-size:10px;letter-spacing:1px;background:#EAF1ED;color:#33574B;padding:3px 8px;border-radius:5px;">GET</span>
+        <span style="font-family:Consolas,monospace;font-size:12px;color:#1B1A18;word-break:break-all;">/api/v1/example/groups</span>
+        <span style="margin-left:auto;font-size:11.5px;color:#7C766B;">参考数据</span>
+      </section>
+      <section style="text-align:left;padding:8px 14px 16px;">
+        <p style="text-align:left;margin:0 0 8px;font-size:13.5px;color:#3D3A35;line-height:1.75;">返回当前支持的类型清单。无入参、不分页。</p>
+        <p style="text-align:left;margin:0;font-size:13.5px;color:#3D3A35;line-height:1.75;"><strong style="font-weight:600;color:#1B1A18;">实践：</strong>启动时拉取并缓存，每日刷新一次，不要写死。</p>
+      </section>
+    </section>
+
+    <!-- 流程步骤 -->
+    <section style="text-align:left;border:1px solid #E4DFD6;background:#FFFFFF;border-radius:12px;padding:20px 20px 16px;margin:18px 0 22px;">
+      <p style="text-align:left;margin:0 0 14px;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.2px;color:#33574B;">// FLOW · 全链路四步</p>
+      <section style="text-align:left;position:relative;padding-left:32px;padding-bottom:16px;border-left:1px solid #E4DFD6;margin-left:11px;">
+        <span style="position:absolute;left:-12px;top:0;width:23px;height:23px;border-radius:50%;border:1px solid #E4DFD6;background:#FFFFFF;font-family:Consolas,monospace;font-size:10.5px;color:#33574B;display:inline-block;line-height:21px;text-align:center;">1</span>
+        <span style="display:block;font-size:13.5px;font-weight:600;color:#1B1A18;line-height:1.5;">校验并分组</span>
+        <span style="display:block;font-size:12.5px;color:#7C766B;line-height:1.7;">按类型分组，每批不超过上限，逐批生成幂等键。</span>
+      </section>
+      <section style="text-align:left;position:relative;padding-left:32px;padding-bottom:16px;border-left:1px solid #E4DFD6;margin-left:11px;">
+        <span style="position:absolute;left:-12px;top:0;width:23px;height:23px;border-radius:50%;border:1px solid #E4DFD6;background:#FFFFFF;font-family:Consolas,monospace;font-size:10.5px;color:#33574B;display:inline-block;line-height:21px;text-align:center;">2</span>
+        <span style="display:block;font-size:13.5px;font-weight:600;color:#1B1A18;line-height:1.5;">提交并留痕</span>
+        <span style="display:block;font-size:12.5px;color:#7C766B;line-height:1.7;">保存受理回执与关联键，用于后续对账。</span>
+      </section>
+      <section style="text-align:left;position:relative;padding-left:32px;padding-bottom:16px;border-left:1px solid #E4DFD6;margin-left:11px;">
+        <span style="position:absolute;left:-12px;top:0;width:23px;height:23px;border-radius:50%;border:1px solid #E4DFD6;background:#FFFFFF;font-family:Consolas,monospace;font-size:10.5px;color:#33574B;display:inline-block;line-height:21px;text-align:center;">3</span>
+        <span style="display:block;font-size:13.5px;font-weight:600;color:#1B1A18;line-height:1.5;">轮询到终态</span>
+        <span style="display:block;font-size:12.5px;color:#7C766B;line-height:1.7;">按退避策略查询，只认终态，不认中间态。</span>
+      </section>
+      <section style="text-align:left;position:relative;padding-left:32px;margin-left:11px;">
+        <span style="position:absolute;left:-12px;top:0;width:23px;height:23px;border-radius:50%;border:1px solid #E4DFD6;background:#FFFFFF;font-family:Consolas,monospace;font-size:10.5px;color:#33574B;display:inline-block;line-height:21px;text-align:center;">4</span>
+        <span style="display:block;font-size:13.5px;font-weight:600;color:#1B1A18;line-height:1.5;">落库并复核</span>
+        <span style="display:block;font-size:12.5px;color:#7C766B;line-height:1.7;">逐条保存结果证据，失败项单独归类。</span>
+      </section>
+    </section>
+
+    <!-- 自检清单 -->
+    <p style="text-align:left;margin:0 0 8px;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.2px;color:#33574B;">// CHECKLIST · 开跑之前</p>
+    <section style="text-align:left;margin:0 0 20px;">
+      <p style="text-align:left;margin:0 0 7px;padding-left:24px;position:relative;font-size:13px;color:#3D3A35;line-height:1.7;"><span style="position:absolute;left:0;top:4px;width:12px;height:12px;border:1px solid #CFC8BB;border-radius:3px;background:#FFFFFF;"></span>凭证可用，且有自动刷新机制</p>
+      <p style="text-align:left;margin:0 0 7px;padding-left:24px;position:relative;font-size:13px;color:#3D3A35;line-height:1.7;"><span style="position:absolute;left:0;top:4px;width:12px;height:12px;border:1px solid #CFC8BB;border-radius:3px;background:#FFFFFF;"></span>主体已完成核验，否则直接被拒</p>
+      <p style="text-align:left;margin:0;padding-left:24px;position:relative;font-size:13px;color:#3D3A35;line-height:1.7;"><span style="position:absolute;left:0;top:4px;width:12px;height:12px;border:1px solid #CFC8BB;border-radius:3px;background:#FFFFFF;"></span>幂等键可本地持久化，防重复投递</p>
+    </section>
+  </section>
+
+  <!-- ===== 章节 02：表格 + 代码块 + 状态芯片 ===== -->
+  <section style="text-align:left;margin-top:38px;">
+    <section style="text-align:left;display:flex;align-items:baseline;gap:12px;padding-bottom:12px;border-bottom:1px solid #E4DFD6;margin-bottom:18px;">
+      <span style="font-family:Consolas,monospace;font-size:11px;letter-spacing:1.2px;color:#33574B;flex:none;">02</span>
+      <span style="font-size:20px;font-weight:600;color:#1B1A18;">字段与契约</span>
+    </section>
+
+    <!-- 表格 -->
+    <table style="width:100%;border-collapse:collapse;font-size:13px;margin:10px 0 18px;">
+      <thead>
+        <tr>
+          <th style="text-align:left;font-weight:500;font-size:10.5px;letter-spacing:0.7px;color:#7C766B;padding:8px 10px 8px 0;border-bottom:1px solid #E4DFD6;">字段</th>
+          <th style="text-align:left;font-weight:500;font-size:10.5px;letter-spacing:0.7px;color:#7C766B;padding:8px 10px 8px 0;border-bottom:1px solid #E4DFD6;">要求</th>
+          <th style="text-align:left;font-weight:500;font-size:10.5px;letter-spacing:0.7px;color:#7C766B;padding:8px 0;border-bottom:1px solid #E4DFD6;">说明</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding:10px 10px 10px 0;border-bottom:1px solid #EFEBE4;vertical-align:top;line-height:1.6;"><span style="font-family:Consolas,monospace;font-size:11.5px;background:#F2F0EA;border:1px solid #E8E3DA;border-radius:4px;padding:1px 5px;color:#33312C;">groupId</span></td>
+          <td style="padding:10px 10px 10px 0;border-bottom:1px solid #EFEBE4;vertical-align:top;"><span style="font-family:Consolas,monospace;font-size:10.5px;color:#9C6320;letter-spacing:0.6px;">必填</span></td>
+          <td style="padding:10px 0;border-bottom:1px solid #EFEBE4;vertical-align:top;line-height:1.6;color:#3D3A35;">从参考接口拉取，不要写死。</td>
+        </tr>
+        <tr>
+          <td style="padding:10px 10px 10px 0;border-bottom:1px solid #EFEBE4;vertical-align:top;line-height:1.6;"><span style="font-family:Consolas,monospace;font-size:11.5px;background:#F2F0EA;border:1px solid #E8E3DA;border-radius:4px;padding:1px 5px;color:#33312C;">callback</span></td>
+          <td style="padding:10px 10px 10px 0;border-bottom:1px solid #EFEBE4;vertical-align:top;"><span style="font-family:Consolas,monospace;font-size:10.5px;color:#A8A195;letter-spacing:0.6px;">选填</span></td>
+          <td style="padding:10px 0;border-bottom:1px solid #EFEBE4;vertical-align:top;line-height:1.6;color:#3D3A35;">仅作辅助，不作为终态依据。</td>
+        </tr>
+        <tr>
+          <td style="padding:10px 10px 10px 0;vertical-align:top;line-height:1.6;"><span style="font-family:Consolas,monospace;font-size:11.5px;background:#F2F0EA;border:1px solid #E8E3DA;border-radius:4px;padding:1px 5px;color:#33312C;">idempotencyKey</span></td>
+          <td style="padding:10px 10px 10px 0;vertical-align:top;"><span style="font-family:Consolas,monospace;font-size:10.5px;color:#9C6320;letter-spacing:0.6px;">必填</span></td>
+          <td style="padding:10px 0;vertical-align:top;line-height:1.6;color:#3D3A35;">同一批重试必须复用同一个键。</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 代码块：全篇唯一深色块 -->
+    <section style="text-align:left;background:#1E211D;border:1px solid #2E322B;border-radius:10px;margin:16px 0 20px;padding:14px 16px;">
+      <p style="text-align:left;margin:0 0 9px;font-family:Consolas,monospace;font-size:9.5px;letter-spacing:1.2px;color:#6E786A;text-transform:uppercase;">http · 最小可用请求</p>
+      <p style="text-align:left;margin:0;font-family:Consolas,monospace;font-size:11.5px;line-height:1.75;color:#D6DAD2;white-space:pre-wrap;word-break:break-word;">POST /api/v1/example/submission HTTP/1.1
+Authorization: Bearer &lt;token&gt;
+Idempotency-Key: batch20261213_001
+
+{
+  "groupId": "EXAMPLE",
+  "items": ["https://example.com/a/001"]
+}</p>
+    </section>
+
+    <!-- 状态芯片 -->
+    <p style="text-align:left;margin:0 0 10px;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.2px;color:#33574B;">// STATE · 四种终态</p>
+    <p style="text-align:left;margin:0 0 14px;">
+      <span style="display:inline-block;font-family:Consolas,monospace;font-size:10.5px;padding:2px 7px;border-radius:4px;background:#EAF1ED;border:1px solid #D9E6DF;color:#33574B;margin:0 6px 6px 0;">成功</span>
+      <span style="display:inline-block;font-family:Consolas,monospace;font-size:10.5px;padding:2px 7px;border-radius:4px;background:#E9EFF5;border:1px solid #D8E3EC;color:#2E5471;margin:0 6px 6px 0;">进行中</span>
+      <span style="display:inline-block;font-family:Consolas,monospace;font-size:10.5px;padding:2px 7px;border-radius:4px;background:#FBF1E1;border:1px solid #F0E0C6;color:#9C6320;margin:0 6px 6px 0;">需重试</span>
+      <span style="display:inline-block;font-family:Consolas,monospace;font-size:10.5px;padding:2px 7px;border-radius:4px;background:#FBEBE8;border:1px solid #F1DAD5;color:#9A3C32;margin:0 6px 6px 0;">失败</span>
+    </p>
+
+    <!-- 提示块 danger -->
+    <section style="text-align:left;border-left:2px solid #9A3C32;background:#FBEBE8;padding:12px 16px;border-radius:0 8px 8px 0;margin:16px 0 20px;">
+      <span style="display:block;font-family:Consolas,monospace;font-size:10px;letter-spacing:1.2px;color:#9A3C32;margin-bottom:5px;text-transform:uppercase;">注意</span>
+      <p style="text-align:left;margin:0;font-size:13px;color:#3D3A35;line-height:1.75;">状态只能由结果接口判定，不要拿受理回执或缓存值当终态。</p>
+    </section>
+  </section>
+
+  <!-- ===== 页脚 ===== -->
+  <section style="text-align:left;border-top:1px solid #E4DFD6;margin-top:34px;padding-top:16px;">
+    <p style="text-align:left;margin:0 0 6px;font-size:12px;color:#7C766B;line-height:1.8;"><strong style="color:#3D3A35;">资料来源：</strong>在这里列出规范 / 文档 / 数据出处与时点。单方口径标注「需核实原文」。</p>
+    <p style="text-align:left;margin:0;font-size:12px;color:#7C766B;line-height:1.8;"><strong style="color:#3D3A35;">口径说明：</strong>写清适用范围与不覆盖的情形。本文为技术梳理，不构成投资建议。</p>
+  </section>
+
+  <section style="text-align:center;margin-top:26px;font-family:Consolas,monospace;font-size:10px;letter-spacing:2px;color:#A29B8E;">— 青册完 · MANUAL CLOSED —</section>
+
+</section>
+</body>
+</html>
